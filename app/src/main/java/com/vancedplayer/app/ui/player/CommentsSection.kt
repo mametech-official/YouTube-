@@ -125,7 +125,7 @@ internal fun CommentsSection(videoId: String, apiKey: String) {
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {
-                error = ErrorText.of(e)
+                error = com.vancedplayer.app.util.ErrorText.of(e)
             }
             loading = false
         }
